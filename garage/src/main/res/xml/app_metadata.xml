@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    App-level description read by agents during discovery.
+    Structure follows Google's ChatApp sample: primary domain, operational patterns, constraints.
+    Both appfn:description (1.0.x) and appfn:instructions (newer releases) are set to the same text.
+-->
+<AppFunctionAppMetadata xmlns:appfn="http://schemas.android.com/apk/androidx.appfunctions"
+    appfn:description="Manages the user's recreational vehicles (jet ski, snowmobile, motorcycle): energy level, range, lock state, location, service schedule and maintenance reminders.
+Operational Patterns:
+  - Always call 'listVehicles' first to resolve a vehicle name to its 'vehicleId'.
+  - To prepare a vehicle for a trip, call 'getVehicleStatus', then add one reminder per problem found (low energy, service due, unlocked).
+  - Call 'listReminders' before adding a reminder to avoid duplicates.
+Constraints:
+  - Every vehicleId must come from 'listVehicles'.
+  - Energy below 30 percent or a service due within 7 days needs attention before a trip."
+    appfn:instructions="Manages the user's recreational vehicles (jet ski, snowmobile, motorcycle): energy level, range, lock state, location, service schedule and maintenance reminders.
+Operational Patterns:
+  - Always call 'listVehicles' first to resolve a vehicle name to its 'vehicleId'.
+  - To prepare a vehicle for a trip, call 'getVehicleStatus', then add one reminder per problem found (low energy, service due, unlocked).
+  - Call 'listReminders' before adding a reminder to avoid duplicates.
+Constraints:
+  - Every vehicleId must come from 'listVehicles'.
+  - Energy below 30 percent or a service due within 7 days needs attention before a trip."
+    appfn:displayDescription="@string/app_function_app_display_description" />

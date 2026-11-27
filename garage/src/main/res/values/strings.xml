@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Garage</string>
+    <string name="app_function_app_description">Manages the user\'s recreational vehicles: status, locks and maintenance reminders.</string>
+    <string name="app_function_app_display_description">Garage: check, lock and maintain your vehicles</string>
+</resources>
